@@ -1,0 +1,76 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero{
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(45deg, #49a09d, #5f2c82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hero h1{
+  color: #fff;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-top: -50px;
+  margin-bottom: 50px;
+}
+.hero h1 span{
+  color: #ff0;
+}
+textarea{
+  width: 600px;
+  height: 200px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  padding: 20px;
+  font-size: 1.2rem;
+  resize: none;
+  margin-bottom: 30px;
+}
+.row{
+  width: 600px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+button{
+  background: #ff0;
+  font-size: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+button img{
+  width: 30px;
+  margin-right: 10px;
+}
+select{
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  appearance: none;
+  background-image: url(images/dropdown.png);
+  background-repeat: no-repeat;
+  background-size: 35px;
+  background-position: right 15px center;
+
+  cursor: pointer;
+
+
+}
